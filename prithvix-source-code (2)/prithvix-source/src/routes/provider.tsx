@@ -53,8 +53,7 @@ export const Route = createFileRoute("/provider")({
       { property: "og:title", content: "Food Provider Dashboard — Prithvi Food Rescue" },
       {
         property: "og:description",
-        content:
-          "Manage surplus food donations, review incoming claims, and track live rescues.",
+        content: "Manage surplus food donations, review incoming claims, and track live rescues.",
       },
     ],
   }),
@@ -81,6 +80,14 @@ export function ProviderDashboard() {
       const org = currentUser.org?.toLowerCase() || "";
       const name = currentUser.name?.toLowerCase() || "";
       const dName = donorName.toLowerCase();
+      <Card className="border-green-200 bg-green-50">
+  <CardHeader>
+    <CardTitle>Food Safety Tip 🌱</CardTitle>
+    <CardDescription>
+      Keep hot food at 65°C or above. Always mention preparation and expiry time.
+    </CardDescription>
+  </CardHeader>
+</Card>
       return (org && dName.includes(org)) || (name && dName.includes(name));
     },
     [currentUser],
@@ -108,8 +115,7 @@ export function ProviderDashboard() {
     .filter((d) => d.status === "Collected" || d.status === "Requested")
     .reduce((sum, d) => sum + d.quantityKg, 0);
 
-  const providerName =
-    currentUser?.org || currentUser?.name || "Sunrise Campus Kitchen";
+  const providerName = currentUser?.org || currentUser?.name || "Sunrise Campus Kitchen";
 
   // Provider Action: Approve claim
   async function handleApproveClaim(req: FoodClaimRequest) {
@@ -214,7 +220,10 @@ export function ProviderDashboard() {
             </CardDescription>
           </div>
           {pendingRequestsCount > 0 && (
-            <Badge variant="outline" className="border-amber-500/30 bg-amber-500/10 text-amber-700 dark:text-amber-400">
+            <Badge
+              variant="outline"
+              className="border-amber-500/30 bg-amber-500/10 text-amber-700 dark:text-amber-400"
+            >
               {pendingRequestsCount} Action Required
             </Badge>
           )}
@@ -258,7 +267,9 @@ export function ProviderDashboard() {
                       </TableCell>
                       <TableCell>
                         <span className="font-semibold">{req.quantityKg} kg</span>
-                        <span className="ml-1 text-xs text-muted-foreground">({req.meals} meals)</span>
+                        <span className="ml-1 text-xs text-muted-foreground">
+                          ({req.meals} meals)
+                        </span>
                       </TableCell>
                       <TableCell>
                         <div className="flex items-center gap-1.5 text-xs text-muted-foreground">
@@ -273,22 +284,34 @@ export function ProviderDashboard() {
                       </TableCell>
                       <TableCell>
                         {req.status === "Requested" && (
-                          <Badge variant="outline" className="border-amber-500/40 bg-amber-500/10 text-amber-700 dark:text-amber-400">
+                          <Badge
+                            variant="outline"
+                            className="border-amber-500/40 bg-amber-500/10 text-amber-700 dark:text-amber-400"
+                          >
                             Pending Approval
                           </Badge>
                         )}
                         {req.status === "Approved" && (
-                          <Badge variant="outline" className="border-blue-500/40 bg-blue-500/10 text-blue-700 dark:text-blue-400">
+                          <Badge
+                            variant="outline"
+                            className="border-blue-500/40 bg-blue-500/10 text-blue-700 dark:text-blue-400"
+                          >
                             Approved · Ready
                           </Badge>
                         )}
                         {req.status === "In transit" && (
-                          <Badge variant="outline" className="border-indigo-500/40 bg-indigo-500/10 text-indigo-700 dark:text-indigo-400">
+                          <Badge
+                            variant="outline"
+                            className="border-indigo-500/40 bg-indigo-500/10 text-indigo-700 dark:text-indigo-400"
+                          >
                             In Transit
                           </Badge>
                         )}
                         {req.status === "Delivered" && (
-                          <Badge variant="outline" className="border-emerald-500/40 bg-emerald-500/10 text-emerald-700 dark:text-emerald-400">
+                          <Badge
+                            variant="outline"
+                            className="border-emerald-500/40 bg-emerald-500/10 text-emerald-700 dark:text-emerald-400"
+                          >
                             Delivered
                           </Badge>
                         )}
@@ -422,7 +445,9 @@ export function ProviderDashboard() {
                     <div className="mt-3 space-y-1 text-xs text-muted-foreground">
                       <p className="flex items-center gap-1.5">
                         <Clock className="size-3.5 text-primary shrink-0" />
-                        <span>Prep: {don.preparedAt} · Exp: {don.expiresAt}</span>
+                        <span>
+                          Prep: {don.preparedAt} · Exp: {don.expiresAt}
+                        </span>
                       </p>
                       <p className="flex items-center gap-1.5 truncate">
                         <MapPin className="size-3.5 text-primary shrink-0" />
