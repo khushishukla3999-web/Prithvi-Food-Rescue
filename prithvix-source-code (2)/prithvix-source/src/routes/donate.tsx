@@ -211,6 +211,7 @@ function DonatePage() {
   });
 
   return (
+  
     <AppShell
       title="Food Donation"
       subtitle="Donate surplus and fresh food to verified community kitchens & shelters"
@@ -229,7 +230,7 @@ function DonatePage() {
             <div>
               <CardTitle className="flex items-center gap-2 text-base font-semibold">
                 <HeartHandshake className="size-5 text-primary" aria-hidden="true" />
-                Food Donation Form
+                Food Donation Form & tracking 
               </CardTitle>
               <CardDescription className="text-xs">
                 Fill in the food details. Nearby verified NGOs and kitchens will be notified
