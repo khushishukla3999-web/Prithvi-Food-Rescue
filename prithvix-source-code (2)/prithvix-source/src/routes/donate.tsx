@@ -284,7 +284,7 @@ function DonatePage() {
                     <Input
                       id="quantityKg"
                       type="number"
-                      step="0.5"
+                      step="1"
                       min="0.5"
                       placeholder="e.g. 15"
                       value={form.quantityKg}
