@@ -383,6 +383,7 @@ function DonatePage() {
                       id="preparedAt"
                       type="time"
                       value={form.preparedAt}
+                      required 
                       onChange={(e) => {
                         setForm({ ...form, preparedAt: e.target.value });
                         if (errors.preparedAt) setErrors({ ...errors, preparedAt: undefined });
