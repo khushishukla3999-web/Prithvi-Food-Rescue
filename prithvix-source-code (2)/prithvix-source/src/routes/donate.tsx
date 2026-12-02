@@ -282,6 +282,7 @@ function DonatePage() {
                       )}
                     </div>
                     <Input
+                    aria-label="Food preparation time"
                       id="quantityKg"
                       type="number"
                       step="1"
