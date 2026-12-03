@@ -287,7 +287,7 @@ function DonatePage() {
                       type="number"
                       step="1"
                       min="0.5"
-                      placeholder="e.g. 15"
+                      placeholder="Enter food quantity in kg"
                       value={form.quantityKg}
                       onChange={(e) => {
                         setForm({ ...form, quantityKg: e.target.value });
