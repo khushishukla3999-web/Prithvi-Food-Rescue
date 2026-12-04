@@ -230,7 +230,7 @@ function DonatePage() {
             <div>
               <CardTitle className="flex items-center gap-2 text-base font-semibold">
                 <HeartHandshake className="size-5 text-primary" aria-hidden="true" />
-                Food Donation Form & tracking 
+                Food Donation Form 🍱
               </CardTitle>
               <CardDescription className="text-xs">
                 Fill in the food details. Nearby verified NGOs and kitchens will be notified
