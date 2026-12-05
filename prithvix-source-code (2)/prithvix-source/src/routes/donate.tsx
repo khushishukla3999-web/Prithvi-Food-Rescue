@@ -233,8 +233,7 @@ function DonatePage() {
                 Food Donation Form 🍱
               </CardTitle>
               <CardDescription className="text-xs">
-                Fill in the food details. Nearby verified NGOs and kitchens will be notified
-                immediately.
+                Help reduced food waste by sharing fresh meals with those in need .
               </CardDescription>
             </div>
             <DemoBadge />
