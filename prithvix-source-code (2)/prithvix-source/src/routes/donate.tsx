@@ -150,6 +150,14 @@ function DonatePage() {
     } else if (form.preparedAt && form.expiresAt === form.preparedAt) {
       nextErrors.expiresAt = "Expiry time must be after preparation time.";
     }
+    if (!form.expiresAt) {
+  nextErrors.expiresAt = "Please enter food expiry time.";
+} else if (
+  form.preparedAt &&
+  form.expiresAt === form.preparedAt
+) {
+  nextErrors.expiresAt = "Expiry time must be different from preparation time.";
+}
 
     setErrors(nextErrors);
     return Object.keys(nextErrors).length === 0;
