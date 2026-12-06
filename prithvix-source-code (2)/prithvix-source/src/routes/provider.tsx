@@ -206,6 +206,26 @@ export function ProviderDashboard() {
         />
       </div>
 
+{/* Food Safety Tip */}
+<Card className="border-primary/20 bg-primary/5">
+  <CardHeader>
+    <CardTitle className="flex items-center gap-2 text-base">
+      <span className="text-lg">🛡️</span>
+      Food Safety Tip
+    </CardTitle>
+    <CardDescription>
+      Keep every food donation safe and fresh.
+    </CardDescription>
+  </CardHeader>
+  <CardContent>
+    <p className="text-sm text-muted-foreground">
+      Store cooked food at safe temperatures, use clean
+      containers, and check freshness before every donation.
+    </p>
+  </CardContent>
+</Card>
+
+
       {/* SECTION 1: INCOMING RECIPIENT CLAIM REQUESTS */}
       <Card className="mt-6 border-primary/20 shadow-xs">
         <CardHeader className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
