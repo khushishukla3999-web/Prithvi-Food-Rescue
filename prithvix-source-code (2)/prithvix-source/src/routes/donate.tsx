@@ -284,7 +284,7 @@ function DonatePage() {
                     aria-label="Food preparation time"
                       id="quantityKg"
                       type="number"
-                      step="1"
+                      step="0.5"
                       min="0.5"
                       placeholder="Enter food quantity in kg"
                       value={form.quantityKg}
